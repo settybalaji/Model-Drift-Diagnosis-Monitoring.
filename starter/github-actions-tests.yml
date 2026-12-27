@@ -1,0 +1,14 @@
+# Copy this file to .github/workflows/tests.yml in your repository.
+# GitHub then runs your tests on every push. Public repositories run free.
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: pytest -q

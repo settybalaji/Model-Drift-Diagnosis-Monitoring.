@@ -1,0 +1,26 @@
+VIBRATION LOGGER - FIRMWARE 2.3 - RELEASE NOTES
+(fictional vendor bulletin, written for Torodo training use)
+
+Applies to: wired vibration loggers, hardware revision C
+Release date: 21 September 2026
+
+What is new
+-----------
+1. Faster start-up after a power cut (about 4 seconds instead of 11).
+2. Better battery life in sleep mode.
+3. Default measurement range changed from +/-8 g to +/-4 g.
+   This doubles the resolution on quiet machines.
+4. Fixed: the status LED sometimes stayed amber after a successful upload.
+
+Please note
+-----------
+- Raw output is still signed 16-bit counts.
+- At +/-8 g there are 4096 counts per g. At +/-4 g there are 8192 counts per g.
+- If your gateway or software converts counts to g with a fixed number,
+  update that number when you install this firmware. Otherwise your values in g
+  will be wrong.
+- The range can be set back to +/-8 g from the configuration menu.
+
+Upgrade path
+------------
+2.1 -> 2.3 and 2.2 -> 2.3 are supported. Do not downgrade below 2.2.
